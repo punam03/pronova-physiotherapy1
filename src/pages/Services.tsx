@@ -1,3 +1,4 @@
+import BodyMap from "@/components/BodyMap";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import CTASection from "@/components/home/CTASection";
@@ -87,6 +88,8 @@ const Services = () => {
       <Header />
       <main>
         {/* Hero Section */}
+        <BodyMap className="pt-24 md:pt-36" />
+
         <section className="pt-24 pb-10 md:pt-36 md:pb-20 bg-primary relative overflow-hidden">
           <div className="absolute inset-0 overflow-hidden">
             <div className="absolute -top-20 -right-20 w-40 h-40 md:w-96 md:h-96 bg-primary-foreground/5 rounded-full" />
