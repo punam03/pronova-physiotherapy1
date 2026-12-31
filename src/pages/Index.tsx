@@ -7,6 +7,8 @@ import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Testimonials from "@/components/home/Testimonials";
 import CTASection from "@/components/home/CTASection";
 
+import BodyMap from "@/components/BodyMap";
+
 const Index = () => {
   return (
     <div className="min-h-screen">
@@ -14,6 +16,7 @@ const Index = () => {
       <main>
         <Hero />
         <OnlineSessions />
+        <BodyMap />
         <ServicesOverview />
         <WhyChooseUs />
         <Testimonials />

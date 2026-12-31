@@ -68,6 +68,7 @@ const faqs = [
     email: "",
     phone: "",
     message: "",
+    help: "",
   });
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -77,7 +78,7 @@ const faqs = [
       name: formData.name,
       email: formData.email,
       phone: formData.phone,
-      message: formData.message,
+      message: formData.help ? `Help needed: ${formData.help}\n\n${formData.message}` : formData.message,
     };
 
     // Send email to clinic
@@ -226,6 +227,24 @@ const faqs = [
                       />
                     </div>
                   </div>
+                  <div>
+                    <label htmlFor="help" className="block text-sm font-medium text-foreground mb-2">What do you need help with?</label>
+                    <select id="help" value={formData.help} onChange={(e) => setFormData({ ...formData, help: e.target.value })}
+                      className="w-full h-11 rounded-md border border-input bg-background px-3 text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+                      <option value="">Select...</option>
+                      <option>Back pain / Sciatica</option>
+                      <option>Neck pain</option>
+                      <option>Shoulder pain</option>
+                      <option>Knee pain</option>
+                      <option>Ankle / Heel pain</option>
+                      <option>Post-surgery rehab</option>
+                      <option>Sports injury</option>
+                      <option>Senior care</option>
+                      <option>Posture correction</option>
+                      <option>Other / not sure</option>
+                    </select>
+                  </div>
+
                   <div>
                     <label htmlFor="message" className="block text-xs md:text-sm font-medium text-foreground mb-1 md:mb-1.5">
                       Message
