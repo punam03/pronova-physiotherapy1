@@ -68,7 +68,7 @@ const OnlineSessions = () => {
             </div>
 
             <Button variant="accent" size="lg" asChild className="w-full sm:w-auto">
-              <Link to="/contact" className="flex items-center justify-center gap-2">
+              <Link to="/#painsec" className="flex items-center justify-center gap-2">
                 Book Now
               </Link>
             </Button>

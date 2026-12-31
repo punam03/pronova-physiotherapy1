@@ -156,7 +156,7 @@ const Services = () => {
                 Don't see your condition? We treat many more. Get in touch for a consultation.
               </p>
               <Button variant="accent" size="lg" asChild className="w-full sm:w-auto">
-                <Link to="/contact" className="flex items-center justify-center gap-2">
+                <Link to="/#painsec" className="flex items-center justify-center gap-2">
                   Book Consultation
                   <ArrowRight className="w-4 h-4" />
                 </Link>
