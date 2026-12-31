@@ -23,7 +23,7 @@ const CTASection = () => {
 
           <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
             <Button variant="accent" size="xl" asChild className="w-full sm:w-auto">
-              <Link to="/contact" className="flex items-center justify-center gap-2">
+              <Link to="/#painsec" className="flex items-center justify-center gap-2">
                 <Calendar className="w-5 h-5" />
                 Book Appointment
                 <ArrowRight className="w-5 h-5" />

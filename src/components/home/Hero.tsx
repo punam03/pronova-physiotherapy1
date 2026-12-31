@@ -40,7 +40,7 @@ const Hero = () => {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 animate-fade-up stagger-3">
             <Button variant="accent" size="lg" asChild className="w-full sm:w-auto">
-              <Link to="/contact" className="flex items-center justify-center gap-2">
+              <Link to="/#painsec" className="flex items-center justify-center gap-2">
                 <Calendar className="w-5 h-5" />
                 Book Appointment
                 <ArrowRight className="w-4 h-4" />

@@ -71,7 +71,7 @@ const Header = () => {
               </a>
             </Button>
             <Button variant="accent" size="sm" asChild>
-              <Link to="/contact">Book Appointment</Link>
+              <Link to="/#painsec">Book Appointment</Link>
             </Button>
           </div>
 
@@ -110,7 +110,7 @@ const Header = () => {
                   </a>
                 </Button>
                 <Button variant="accent" size="sm" asChild className="w-full">
-                  <Link to="/contact">Book Appointment</Link>
+                  <Link to="/#painsec">Book Appointment</Link>
                 </Button>
               </div>
             </div>
